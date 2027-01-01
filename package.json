@@ -65,7 +65,7 @@
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30",
     "@types/node": "^22.20.4",
-    "aws-cdk": "2.1143.0",
+    "aws-cdk": "2.1153.0",
     "aws-cdk-lib": "^2.273.0",
     "cdk-jwks-parameter": "^0.1.0",
     "cdk-jwks-secret": "^0.2.0",
@@ -73,11 +73,11 @@
     "constructs": "^10.5.0",
     "esbuild": "^0.28.2",
     "jest": "^30",
-    "oxfmt": "^0.70.0",
+    "oxfmt": "^0.85.0",
     "oxlint": "^1.85.0",
     "oxlint-tsgolint": "^7.0.2003",
-    "tsx": "4.23.15",
-    "typescript": "~7.0.2"
+    "tsx": "4.23.18",
+    "typescript": "~7.1.2"
   },
   "peerDependencies": {
     "aws-cdk-lib": "^2.273.0",
